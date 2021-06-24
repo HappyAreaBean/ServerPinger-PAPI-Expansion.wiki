@@ -1,1 +1,1 @@
-Welcome to the Status wiki!
+歡迎來到Status的wiki!
