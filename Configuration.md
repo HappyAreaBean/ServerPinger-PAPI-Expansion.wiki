@@ -9,14 +9,28 @@ expansions:
       offline: '&c&lOFFLINE'
       online: '&e<onlineplayers> playing'
 ```
-`offline` - 伺服器離線時會顯示的文本
 
-`check_interval` - 檢查間隔 (秒)
+### **serverpinger**
 
-`online` - 伺服器在線時會顯示的文本
+- `offline` 
 
-## isonlineplayers:
+  Show when server is offline
 
-`offline` - 伺服器離線時會顯示的文本
+- `check_interval`
 
-`online` - 伺服器在線時會顯示的文本 **所有變量請到[這裡](https://github.com/HappyAreaBean/Status/wiki/isonlineplayers)查看**
+  Check interval (seconds)
+
+- `online`
+
+  Show when server is online
+
+### **dynamic**
+
+- `offline` 
+
+  Show when server is offline
+
+- `online`
+
+  Show when server is online
+  - Variable supported: `<onlineplayers>, <max>, <motd>, <version>, <protocol>`
