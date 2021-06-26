@@ -3,11 +3,11 @@
 expansions:
   serverpinger:
     offline: '&cOffline'
-    check_interval: 60
-    online: '&aOffline'
-    isonlineplayers:
+    check_interval: 30
+    online: '&aOnline'
+    dynamic:
       offline: '&c&lOFFLINE'
-      online: '&e{onlineplayers} playing'
+      online: '&e<onlineplayers> playing'
 ```
 `offline` - 伺服器離線時會顯示的文本
 
