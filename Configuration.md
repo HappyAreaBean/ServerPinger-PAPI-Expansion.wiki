@@ -1,4 +1,4 @@
-> An example config in plugins\PlaceholderAPI\config.yml
+> An default ServerPinger config in plugins\PlaceholderAPI\config.yml
 ```yaml
 expansions:
   serverpinger:
