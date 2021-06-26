@@ -1,3 +1,4 @@
+> An example config in plugins\PlaceholderAPI\config.yml
 ```yaml
   status17:
     offline: '&cOffline'
