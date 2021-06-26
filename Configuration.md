@@ -1,6 +1,6 @@
 > An example config in plugins\PlaceholderAPI\config.yml
 ```yaml
-  status17:
+  serverpinger:
     offline: '&cOffline'
     check_interval: 60
     online: '&aOffline'
