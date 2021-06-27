@@ -25,7 +25,7 @@ expansions:
   Show when server is online
 
 ### **dynamic**
-
+> Used by the %serverpinger_dynamic% placeholder
 - `offline` 
 
   Show when server is offline
