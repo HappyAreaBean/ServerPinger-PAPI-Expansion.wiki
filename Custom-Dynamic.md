@@ -1,4 +1,4 @@
-> This feature has been added since v2.1+
+> This feature has been added in v2.1+
 
 ### 📜 This pages contains all the information about Custom Dynamic.
 # What is Custom Dynamic?
