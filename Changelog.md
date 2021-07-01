@@ -1,3 +1,5 @@
+# ⚠ This page may not be up-to-date in every release, you should check the release tab for more accurate version changelog
+
 ## v2.1.1 BETA - Hotfix
 * Fix all non-working issues except for dynamic placeholders
 
