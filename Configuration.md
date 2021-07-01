@@ -16,10 +16,6 @@ expansions:
 
 ### **serverpinger**
 
-- `offline` 
-
-  Show when server is offline
-
 - `check_interval`
 
   Check interval (seconds)
@@ -28,14 +24,23 @@ expansions:
 
   Show when server is online
 
+- `offline` 
+
+  Show when server is offline
+
+
 ### **dynamic**
+
+- `online`
+
+  Show when server is online
+  - Variable supported: `<onlineplayers>, <max>, <motd>, <version>, <protocol>, <online> (Return the default offline message)`
+
 
 - `offline` 
 
   Show when server is offline
   - Variable supported: `<offline> (Return the default offline message)`
 
-- `online`
-
-  Show when server is online
-  - Variable supported: `<onlineplayers>, <max>, <motd>, <version>, <protocol>, <online> (Return the default offline message)`
+### **custom**
+- Please read [Custom Dynamic](https://github.com/HappyAreaBean/ServerPinger-PAPI-Expansion/wiki/Custom-Dynamic)
