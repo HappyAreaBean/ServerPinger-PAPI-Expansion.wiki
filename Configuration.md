@@ -34,7 +34,7 @@ expansions:
 - `online`
 
   Show when server is online
-  - Variable supported: `<onlineplayers>, <max>, <motd>, <version>, <protocol>, <online> (Return the default offline message)`
+  - Variable supported: `<onlineplayers>, <max>, <motd>, <version>, <protocol>, <online> (Return the default online message)`
 
 
 - `offline` 
