@@ -2,12 +2,16 @@
 ```yaml
 expansions:
   serverpinger:
-    offline: '&cOffline'
     check_interval: 30
     online: '&aOnline'
+    offline: '&cOffline'
     dynamic:
-      offline: '&c&lOFFLINE'
       online: '&e<onlineplayers> playing'
+      offline: '&c&lOFFLINE'
+      custom:
+        example:
+          online: '&6&l<onlineplayers>/<max> &eplaying'
+          offline: '&c&l[ OFFLINE ]'
 ```
 
 ### **serverpinger**
